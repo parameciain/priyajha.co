@@ -5,6 +5,7 @@
 ## Key pages
 - [Portfolio](https://priyajha.co/): case studies told halfway, brand and packaging work, how Bloom was run, contact form
 - [Lab](https://priyajha.co/lab/): Storetold, a tool in progress that checks whether AI assistants understand a Shopify store's products and helps fix it in plain words
+- [Lab: AOV Lift](https://priyajha.co/lab/): in progress, helps Shopify owners set a free shipping amount from their own numbers and check whether it grew their average order
 - [Blog](https://priyajha.co/blog/): notes on SEO, AI search and growing brands
 
 ## Articles
